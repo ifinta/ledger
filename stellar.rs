@@ -26,16 +26,28 @@ struct StellarNetworkConfig {
 
 fn stellar_network(env: NetworkEnvironment) -> StellarNetworkConfig {
     match env {
+        //NetworkEnvironment::Test => StellarNetworkConfig {
+        //    name: "TESTNET ⚠️",
+        //    horizon_url: "https://horizon-testnet.stellar.org",
+        //    passphrase: "Test SDF Network ; September 2015",
+        //    friendbot_url: Some("https://friendbot.stellar.org"),
+        //},
+        //NetworkEnvironment::Production => StellarNetworkConfig {
+        //    name: "MAINNET",
+        //    horizon_url: "https://horizon.stellar.org",
+        //    passphrase: "Public Global Stellar Network ; September 2015",
+        //    friendbot_url: None,
+        //},
         NetworkEnvironment::Test => StellarNetworkConfig {
-            name: "TESTNET ⚠️",
-            horizon_url: "https://horizon-testnet.stellar.org",
-            passphrase: "Test SDF Network ; September 2015",
-            friendbot_url: Some("https://friendbot.stellar.org"),
+            name: "local-testnet ⚠️",
+            horizon_url: "https://10.8.0.6:8443",
+            passphrase: "Standalone Network ; February 2017",
+            friendbot_url: Some(https://10.8.0.6:8443/friendbot),
         },
         NetworkEnvironment::Production => StellarNetworkConfig {
-            name: "MAINNET",
-            horizon_url: "https://horizon.stellar.org",
-            passphrase: "Public Global Stellar Network ; September 2015",
+            name: "local-mainnet ⚠️",
+            horizon_url: "https://10.8.0.6:8443",
+            passphrase: "Standalone Network ; February 2017",
             friendbot_url: None,
         },
     }

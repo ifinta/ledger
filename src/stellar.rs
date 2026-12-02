@@ -40,13 +40,13 @@ pub(crate) fn stellar_network(env: NetworkEnvironment) -> StellarNetworkConfig {
         //},
         NetworkEnvironment::Test => StellarNetworkConfig {
             name: "local-testnet ⚠️",
-            horizon_url: "https://10.8.0.1:8443",
+            horizon_url: "https://10.8.0.6:8443",
             passphrase: "Standalone Network ; February 2017",
-            friendbot_url: Some(https://10.8.0.1:8443/friendbot),
+            friendbot_url: Some(https://10.8.0.6:8443/friendbot),
         },
         NetworkEnvironment::Production => StellarNetworkConfig {
             name: "local-mainnet ⚠️",
-            horizon_url: "https://10.8.0.1:8443",
+            horizon_url: "https://10.8.0.6:8443",
             passphrase: "Standalone Network ; February 2017",
             friendbot_url: None,
         },
