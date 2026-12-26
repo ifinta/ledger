@@ -24,7 +24,7 @@ Provides the `Ledger`, `Cyf`, and `SmartContract` traits and their Stellar/Sorob
 - `src/cyf.rs` — `Cyf` trait (stub for CYF token operations)
 - `src/sc/mod.rs` — `SmartContract` trait: XDR encode → simulate → sign → submit → poll
 - `src/sc/zsozso_sc.rs` — `ZsozsoSc` client: ping() on testnet contract
-- `src/sc/proof_of_zsozso_sc.rs` — `ProofOfZsozsoSc` client: lock/unlock/get_locked/ping (mainnet)
+- `src/sc/vault.rs` — generic vault smart contract client (lock/unlock/get_locked/ping)
 - `src/i18n/` — `LedgerI18n` implementations
 - `src/sc/i18n/` — `ScI18n` implementations
 
