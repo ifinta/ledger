@@ -1,4 +1,4 @@
-Merlin's Neogene Backbone (MNB) - ledger
+Merlin's Neogene Backbone (MNB) - zsozso-ledger
 Copyright 2026 István Finta - https://zsozso.info
 
 This product includes software developed by István Finta.
@@ -9,7 +9,7 @@ ensures industrial-grade reliability and accelerated deployment.
 
 Collaboration Acknowledgements:
 - This software was developed with the assistance of AI-pair programming
-  technologies, including Google Gemini and GitHub Copilot.
+  technologies, including Google Gemini, Antigravity, and GitHub Copilot.
 - Special thanks to the GunDB community and Mark Nadal for the
   underlying decentralized database philosophy.
 
