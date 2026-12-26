@@ -4,16 +4,16 @@ The architecture and critical logic of this project are the results of human-led
 
 ## Current Status
 
-- `Ledger`, `SmartContract` traits fully defined
-- `StellarLedger` working (keygen, tx building, Horizon API)
-- `ZsozsoSc` client working (testnet ping)
-- `ProofOfZsozsoSc` client defined (mainnet lock/unlock/get_locked/ping) — contract not yet deployed (`PLACEHOLDER_DEPLOY_FIRST`)
+- `Ledger`, `Vault`, `SmartContract` traits fully defined
+- `StellarLedger` working (`src/stellar.rs`: keygen, tx building, Horizon API)
+- `ZsozsoSc` client active (`src/sc/zsozso_sc.rs`: testnet ping)
+- `StellarVault` generic Soroban vault client working (`src/sc/vault.rs`: per-user dynamic deploy via `__constructor`, lock/unlock/withdraw/balance/ping)
 - `Cyf` trait is a stub — not yet implemented
 - 5 languages for `LedgerI18n` and `ScI18n`
-- No tests (library tested through consuming apps)
+- Standardized `LICENSE`, `NOTICE` (incl. Antigravity), `README.md`, and `SKILL.md`
+- No tests yet (library tested through consuming apps)
 
 ## Next Steps
 
-- [ ] Deploy proof-of-zsozso-sc to mainnet → update `PROOF_OF_ZSOZSO_CONTRACT_ID`
 - [ ] Implement `Cyf` trait (CYF token operations)
 - [ ] Add unit tests
